@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyB3-U3tpzAjiG48eYWmzxO_-vE7cAw47EY',
+    apiKey: '',
     appId: '1:141547950862:web:c08b61ea1feaf064103d5f',
     messagingSenderId: '141547950862',
     projectId: 'taskmate-2a761',
@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC09SE5cweYDT246ymoQ1h5RDG_LglEqXA',
+    apiKey: '',
     appId: '1:141547950862:android:40005b8dd314f32f103d5f',
     messagingSenderId: '141547950862',
     projectId: 'taskmate-2a761',
@@ -59,7 +59,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB3OD5oXnunW4t8bqqLe44AjOBcjuNf7zU',
+    apiKey: '',
     appId: '1:141547950862:ios:9e1c4c12727d5413103d5f',
     messagingSenderId: '141547950862',
     projectId: 'taskmate-2a761',
@@ -68,7 +68,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyB3OD5oXnunW4t8bqqLe44AjOBcjuNf7zU',
+    apiKey: '',
     appId: '1:141547950862:ios:9e1c4c12727d5413103d5f',
     messagingSenderId: '141547950862',
     projectId: 'taskmate-2a761',
@@ -77,7 +77,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyB3-U3tpzAjiG48eYWmzxO_-vE7cAw47EY',
+    apiKey: '',
     appId: '1:141547950862:web:031b138fe705c286103d5f',
     messagingSenderId: '141547950862',
     projectId: 'taskmate-2a761',
